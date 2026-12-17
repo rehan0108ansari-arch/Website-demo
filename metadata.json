@@ -1,0 +1,6 @@
+{
+  "name": "Veranda Roasters — Specialty Coffee & Bakehouse in Bengaluru",
+  "description": "Warm, sunlit specialty coffee roastery and artisan bakehouse in Indiranagar, Bengaluru. Single-estate pour-overs, cold brews, sourdough brunches, and laminated pastries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
